@@ -1,0 +1,165 @@
+<html>
+<head>
+    <title>UP - Characters</title>
+    <style>
+        body{
+            background-color: #F5EFE6;
+            font-family: Georgia;
+            color: #294C60;
+        }
+        .up{
+            display: grid;
+            grid-template-areas:
+                "logo menu menu menu"
+                "side main main main"
+                "side one two three"
+                "bottom bottom bottom bottom";
+            grid-template-columns: 190px 1fr 1fr 1fr;
+            grid-template-rows: 75px 210px 330px 55px;
+            gap: 15px;
+            margin: 25px;
+        }
+        .up div{
+            border-radius: 10px;
+        }
+        .logo{
+            grid-area: logo;
+            background: #DDA15E;
+            color: white;
+            font-size: 45px;
+            font-weight: bold;
+            text-align: center;
+            padding-top: 10px;
+        }
+        .menu{
+            grid-area: menu;
+            background: #294C60;
+            text-align: center;
+            padding-top: 27px;
+        }
+        .side{
+            grid-area: side;
+            background: #8BA888;
+            color: #203729;
+            padding: 20px;
+        }
+        .main{
+            grid-area: main;
+            background: #E8D8BF;
+            padding: 20px;
+        }
+        .main img{
+            width: 32%;
+            height: 170px;
+            float: right;
+            margin-left: 15px;
+        }
+        .one{
+            grid-area: one;
+        }
+        .two{
+            grid-area: two;
+        }
+        .three{
+            grid-area: three;
+        }
+        .one,.two,.three{
+            background: white;
+            padding: 15px;
+        }
+        .bottom{
+            grid-area: bottom;
+            background: #294C60;
+            color: white;
+            text-align: center;
+        }
+        img{
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        h1{
+            font-size: 38px;
+            margin: 10px 0;
+        }
+        h2{
+            font-size: 23px;
+            margin: 10px 0;
+        }
+        h4{
+            color: #99652D;
+            letter-spacing: 2px;
+            margin: 8px 0;
+        }
+        p{
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        a{
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            margin: 22px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="up">
+
+    <div class="logo">UP</div>
+
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="explorers.html">Characters</a>
+        <a href="journey.html">Adventure</a>
+        <a href="message.html">Life Lessons</a>
+    </div>
+
+    <div class="side">
+        <h2>Гол дүрүүд</h2>
+        <hr>
+        <p>Carl Fredricksen</p>
+        <p>Russell</p>
+        <p>Dug</p>
+        <p>Kevin</p>
+        <p>Ellie</p>
+        <p>Charles Muntz</p>
+    </div>
+
+    <div class="main">
+        <img src="https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/0dbf6f34-d035-4a16-bd7d-0c5a8d4e8f2d/kevin13.jpg">
+        <h4>THE EXPLORERS</h4>
+        <h1>Meet the Adventurers</h1>
+        <p>Нэгэн гайхалтай аяллаар холбогдсон өвөрмөц дүрүүд.</p>
+    </div>
+
+    <div class="one">
+        <img src="https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/524984ff-b5da-44fd-a9b3-9f420c23bf87/carl15.jpg">
+        <h4>01 / CARL</h4>
+        <h2>Carl Fredricksen</h2>
+        <p>Мөрөөдлөө биелүүлэхээр аялалд гарсан 78 настай өвөө.</p>
+    </div>
+
+    <div class="two">
+        <img src="https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/f60b5a51-414a-46a7-8194-b283da0b0bb4/russell12.jpg">
+        <h4>02 / RUSSELL</h4>
+        <h2>Russell</h2>
+        <p>Бусдад туслах дуртай, сониуч найман настай аялагч.</p>
+    </div>
+
+    <div class="three">
+        <img src="https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/8e8487f3-4642-4b15-a46a-e62f38002632/dug9.jpg">
+        <h4>03 / DUG</h4>
+        <h2>Dug</h2>
+        <p>Тусгай хүзүүвчний тусламжтайгаар ярьдаг үнэнч нохой.</p>
+    </div>
+
+    <div class="bottom">
+        <p>UP Designed by Тасхын</p>
+    </div>
+
+</div>
+</body>
+</html>
